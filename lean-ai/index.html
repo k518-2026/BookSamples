@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI に証明を書かせて、Lean で確かめる　サンプルコード</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="crumb"><a href="../">書籍のサンプルファイル</a> ＞ AI に証明を書かせて、Lean で確かめる</p>
+<h1>AI に証明を書かせて、Lean で確かめる　サンプルコード</h1>
+<p class="sub">（教育情報分析研究会）</p>
+
+<p><a class="btn" href="lean-ai-samples.zip">すべてまとめてダウンロード（ZIP）</a></p>
+
+<p>本に載せている Lean のコードを、章ごとに1ファイルです（ch01.lean など）。コードのある章だけがあります。第2〜4部の練習問題（practice_part2.lean など）と、付録Eの解答（appendixE.lean）もあります。</p>
+
+<h2>ファイル</h2>
+<table>
+<tr><th>ファイル</th><th>内容</th></tr>
+<tr><td><a href="files/preface.lean">preface.lean</a></td><td>はじめに</td></tr>
+<tr><td><a href="files/ch01.lean">ch01.lean</a></td><td>第1章　AI は証明を「それらしく」書く</td></tr>
+<tr><td><a href="files/ch02.lean">ch02.lean</a></td><td>第2章　Lean が保証すること、保証しないこと</td></tr>
+<tr><td><a href="files/ch03.lean">ch03.lean</a></td><td>第3章　準備：環境と AI の3つの使い方</td></tr>
+<tr><td><a href="files/ch04.lean">ch04.lean</a></td><td>第4章　証明の穴を見つける</td></tr>
+<tr><td><a href="files/ch05.lean">ch05.lean</a></td><td>第5章　命題のすり替えを見つける</td></tr>
+<tr><td><a href="files/ch06.lean">ch06.lean</a></td><td>第6章　型の落とし穴</td></tr>
+<tr><td><a href="files/ch07.lean">ch07.lean</a></td><td>第7章　量化子と「ならば」のずれ</td></tr>
+<tr><td><a href="files/ch08.lean">ch08.lean</a></td><td>第8章　定義のずれ</td></tr>
+<tr><td><a href="files/ch09.lean">ch09.lean</a></td><td>第9章　命題を日本語に戻して読む</td></tr>
+<tr><td><a href="files/practice_part2.lean">practice_part2.lean</a></td><td>第2部の練習問題</td></tr>
+<tr><td><a href="files/ch10.lean">ch10.lean</a></td><td>第10章　Lean の中の自動化（AI ではないもの）</td></tr>
+<tr><td><a href="files/ch11.lean">ch11.lean</a></td><td>第11章　チャットの AI への頼み方</td></tr>
+<tr><td><a href="files/ch12.lean">ch12.lean</a></td><td>第12章　エラーを AI に返す</td></tr>
+<tr><td><a href="files/ch13.lean">ch13.lean</a></td><td>第13章　証明を分けて頼む</td></tr>
+<tr><td><a href="files/ch14.lean">ch14.lean</a></td><td>第14章　Lean を自分で動かす AI</td></tr>
+<tr><td><a href="files/ch15.lean">ch15.lean</a></td><td>第15章　問題文を Lean の命題にする（形式化）</td></tr>
+<tr><td><a href="files/practice_part3.lean">practice_part3.lean</a></td><td>第3部の練習問題</td></tr>
+<tr><td><a href="files/ch16.lean">ch16.lean</a></td><td>第16章　高等学校の証明で</td></tr>
+<tr><td><a href="files/ch17.lean">ch17.lean</a></td><td>第17章　ε-δ を AI に書かせる</td></tr>
+<tr><td><a href="files/ch18.lean">ch18.lean</a></td><td>第18章　群論を AI に書かせる</td></tr>
+<tr><td><a href="files/ch19.lean">ch19.lean</a></td><td>第19章　授業と評価で使う（教員向け）</td></tr>
+<tr><td><a href="files/practice_part4.lean">practice_part4.lean</a></td><td>第4部の練習問題</td></tr>
+<tr><td><a href="files/appendixE.lean">appendixE.lean</a></td><td>付録E　練習問題の解答と解説</td></tr>
+</table>
+
+<h2>使い方</h2>
+<ul>
+<li>ファイルを開いて、内容を Lean に貼って動かします。先頭の <code>import Mathlib</code> の行も、いっしょに貼ってください。</li>
+<li>Lean の動かし方は、本の第1章に書いてあります。</li>
+<li>「--」で始まる行はコメントです。「/-」から「-/」までで囲んだ部分も、コメントです。囲んである部分は、演習か、本文で「わざと通らない例」として示したものです。試すときは、囲みを外してください。</li>
+<li>ファイルの先頭に namespace Ch04 のような行があります。名前がほかのものと重ならないようにするためです。</li>
+</ul>
+
+<div class="note">
+動作確認：Lean 4.35.0・Mathlib（v4.35.0）で、すべてのファイルがエラーなく通ることを確認しています（24ファイル）。本文で、わざと穴（sorry）を残した例では、Lean が「sorry を使っています」という警告を出します。Web 版の Lean は新しい版に更新されることがあり、版が違うと、動かなくなったり、表示が変わったりすることがあります。
+</div>
+
+<footer>MIT License　© 2026 K.Yamamoto</footer>
+</main>
+</body>
+</html>

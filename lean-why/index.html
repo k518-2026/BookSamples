@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lean はなぜ証明できるのか　サンプルコード</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="crumb"><a href="../">書籍のサンプルファイル</a> ＞ Lean はなぜ証明できるのか</p>
+<h1>Lean はなぜ証明できるのか　サンプルコード</h1>
+<p class="sub">算数・数学で証明のしくみを理解し、法律への応用へ（教育情報分析研究会）</p>
+
+<p><a class="btn" href="lean-why-samples.zip">すべてまとめてダウンロード（ZIP）</a></p>
+
+<p>本に載せている Lean のコードを、章ごとに1ファイルです（ch01.lean など）。コードのある章だけがあります。</p>
+
+<h2>ファイル</h2>
+<table>
+<tr><th>ファイル</th><th>内容</th></tr>
+<tr><td><a href="files/ch01.lean">ch01.lean</a></td><td>第1章　Web 版 Lean を動かす：証明を機械に検査させるとは</td></tr>
+<tr><td><a href="files/ch02.lean">ch02.lean</a></td><td>第2章　定義・公理・定理：数学のルールブックを Lean はどう読むか</td></tr>
+<tr><td><a href="files/ch03.lean">ch03.lean</a></td><td>第3章　型と項：数を種類で分ける</td></tr>
+<tr><td><a href="files/ch04.lean">ch04.lean</a></td><td>第4章　命題も型、証明も値</td></tr>
+<tr><td><a href="files/ch05.lean">ch05.lean</a></td><td>第5章　カーネルと tactic：誰のどの部分を信用するか</td></tr>
+<tr><td><a href="files/ch06.lean">ch06.lean</a></td><td>第6章　自然数と足し算：積み木と手順書</td></tr>
+<tr><td><a href="files/ch07.lean">ch07.lean</a></td><td>第7章　「すべての n で成り立つ」を示す：数学的帰納法</td></tr>
+<tr><td><a href="files/ch08.lean">ch08.lean</a></td><td>第8章　引き算とわり算の落とし穴</td></tr>
+<tr><td><a href="files/ch09.lean">ch09.lean</a></td><td>第9章　分数と小数</td></tr>
+<tr><td><a href="files/ch10.lean">ch10.lean</a></td><td>第10章　等号と書き換え</td></tr>
+<tr><td><a href="files/ch11.lean">ch11.lean</a></td><td>第11章　負の数と文字式</td></tr>
+<tr><td><a href="files/ch12.lean">ch12.lean</a></td><td>第12章　方程式：「解く」とは何をすることか</td></tr>
+<tr><td><a href="files/ch13.lean">ch13.lean</a></td><td>第13章　平方根と無理数</td></tr>
+<tr><td><a href="files/ch14.lean">ch14.lean</a></td><td>第14章　関数とグラフ</td></tr>
+<tr><td><a href="files/ch15.lean">ch15.lean</a></td><td>第15章　図形</td></tr>
+<tr><td><a href="files/ch16.lean">ch16.lean</a></td><td>第16章　確率とデータ</td></tr>
+<tr><td><a href="files/ch17.lean">ch17.lean</a></td><td>第17章　論理と集合</td></tr>
+<tr><td><a href="files/ch18.lean">ch18.lean</a></td><td>第18章　数列と総和</td></tr>
+<tr><td><a href="files/ch19.lean">ch19.lean</a></td><td>第19章　指数・対数・三角関数</td></tr>
+<tr><td><a href="files/ch20.lean">ch20.lean</a></td><td>第20章　極限と微分</td></tr>
+<tr><td><a href="files/ch21.lean">ch21.lean</a></td><td>第21章　Mathlib の歩き方</td></tr>
+<tr><td><a href="files/ch22.lean">ch22.lean</a></td><td>第22章　なぜ法律に Lean か</td></tr>
+<tr><td><a href="files/ch23.lean">ch23.lean</a></td><td>第23章　条文を型と命題に直す作法</td></tr>
+<tr><td><a href="files/ch24.lean">ch24.lean</a></td><td>第24章　例題1 保護期間：期間の計算を証明で確かめる</td></tr>
+<tr><td><a href="files/ch25.lean">ch25.lean</a></td><td>第25章　例題2 権利の帰属：誰が著作者で、誰が権利を持つか</td></tr>
+<tr><td><a href="files/ch26.lean">ch26.lean</a></td><td>第26章　例題3 権利制限：「勝手に使ってよい」場合の条件</td></tr>
+<tr><td><a href="files/ch27.lean">ch27.lean</a></td><td>第27章　整合性チェックの実際：おかしなルールを足すと何が起きるか</td></tr>
+<tr><td><a href="files/ch28.lean">ch28.lean</a></td><td>第28章　Lean にできること、できないこと</td></tr>
+</table>
+
+<h2>使い方</h2>
+<ul>
+<li>ファイルを開いて、内容を Lean に貼って動かします。先頭の <code>import Mathlib</code> の行も、いっしょに貼ってください。</li>
+<li>Lean の動かし方は、本の第1章に書いてあります。</li>
+<li>「--」で始まる行はコメントです。「/-」から「-/」までで囲んだ部分も、コメントです。囲んである部分は、演習か、本文で「わざと通らない例」として示したものです。試すときは、囲みを外してください。</li>
+<li>第1〜10章、第22〜28章のファイルには、import Mathlib の行がありません（Mathlib を使わずに動かすコードです）。</li>
+</ul>
+
+<div class="note">
+動作確認：Lean 4.35.0・Mathlib（v4.35.0）で、すべてのファイルがエラーなく通ることを確認しています（28ファイル）。本文で、わざと穴（sorry）を残した例では、Lean が「sorry を使っています」という警告を出します。Web 版の Lean は新しい版に更新されることがあり、版が違うと、動かなくなったり、表示が変わったりすることがあります。
+</div>
+
+<footer>MIT License　© 2026 K.Yamamoto</footer>
+</main>
+</body>
+</html>

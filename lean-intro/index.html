@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lean で学ぶ数学の証明　サンプルコード</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="crumb"><a href="../">書籍のサンプルファイル</a> ＞ Lean で学ぶ数学の証明</p>
+<h1>Lean で学ぶ数学の証明　サンプルコード</h1>
+<p class="sub">中学校・高等学校の数学から大学2年まで（教育情報分析研究会）　<a href="https://www.amazon.co.jp/dp/B0HSKM2JVX">Amazon の本のページ</a></p>
+
+<p><a class="btn" href="lean-intro-samples.zip">すべてまとめてダウンロード（ZIP）</a></p>
+
+<p>本に載せている Lean のコードを、部ごとにまとめてあります（第1部：第1〜7章、第2部：第8〜15章、第3部：第16〜20章、第4部：第21〜27章、付録A）。ファイルの中は、章ごとに見出しの行で区切ってあります。</p>
+
+<h2>ファイル</h2>
+<table>
+<tr><th>ファイル</th><th>内容</th></tr>
+<tr><td><a href="files/Part1_ch01-07.lean">Part1_ch01-07.lean</a></td><td>第1部　中学校までの数学（第1〜7章）</td></tr>
+<tr><td><a href="files/Part2_ch08-15.lean">Part2_ch08-15.lean</a></td><td>第2部　高等学校の数学（第8〜15章）</td></tr>
+<tr><td><a href="files/Part3_ch16-20.lean">Part3_ch16-20.lean</a></td><td>第3部　大学1年の数学（第16〜20章）</td></tr>
+<tr><td><a href="files/Part4_ch21-27.lean">Part4_ch21-27.lean</a></td><td>第4部　大学2年の数学（第21〜27章）</td></tr>
+<tr><td><a href="files/AppendixA.lean">AppendixA.lean</a></td><td>付録A</td></tr>
+</table>
+
+<h2>使い方</h2>
+<ul>
+<li>ファイルを開いて、内容を Lean に貼って動かします。先頭の <code>import Mathlib</code> の行も、いっしょに貼ってください。</li>
+<li>Lean の動かし方は、本の第1章に書いてあります。</li>
+<li>「--」で始まる行はコメントです。「/-」から「-/」までで囲んだ部分も、コメントです。囲んである部分は、演習か、本文で「わざと通らない例」として示したものです。試すときは、囲みを外してください。</li>
+<li>ファイルの先頭に namespace Part1 のような行があります。名前がほかのものと重ならないようにするためです。本文のコードを自分で書くときは、付ける必要はありません。</li>
+</ul>
+
+<div class="note">
+動作確認：Lean 4.35.0・Mathlib（v4.35.0）で、すべてのファイルがエラーなく通ることを確認しています（5ファイル）。本文で、わざと穴（sorry）を残した例では、Lean が「sorry を使っています」という警告を出します。Web 版の Lean は新しい版に更新されることがあり、版が違うと、動かなくなったり、表示が変わったりすることがあります。
+</div>
+
+<footer>MIT License　© 2026 K.Yamamoto</footer>
+</main>
+</body>
+</html>

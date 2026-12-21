@@ -10,6 +10,11 @@ https://k518-2026.github.io/BookSamples/
 | `suuryoka` | 数量化理論 カテゴリデータで多変量解析 | 各章のデータ（txt）、数量化I〜IV類の追加サンプル（csv） |
 | `qca` | 質的比較分析（QCA）入門 | csQCA のサンプル3本（csv） |
 | `eda` | 探索的データ分析 EDA | 第3章〜第13章の練習用データ（xlsx） |
+| `lean-intro` | Lean で学ぶ数学の証明 | 本のコードを部ごとにまとめた Lean ファイル（第1〜4部・付録A） |
+| `lean-ai` | AI に証明を書かせて、Lean で確かめる | 章ごとの Lean ファイル、練習問題、付録Eの解答 |
+| `lean-why` | Lean はなぜ証明できるのか | 章ごとの Lean ファイル |
+
+Lean のファイルは、Lean 4.35.0・Mathlib（v4.35.0）で、すべてエラーなく通ることを確認しています。
 
 『生成AIと作る、学校の校務自動化 GAS入門』（第1巻〜第3巻）のサンプルは、別のリポジトリ（GasKoumuSamples）にあります。
 
