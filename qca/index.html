@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>質的比較分析（QCA）入門　サンプルファイル</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="crumb"><a href="../">書籍のサンプルファイル</a> ＞ 質的比較分析（QCA）入門</p>
+<h1>質的比較分析（QCA）入門　サンプルファイル</h1>
+<p class="sub">経験と勘をデータでつなぐ教育改善の手法（教育情報分析研究会）　<a href="https://www.amazon.co.jp/dp/B0HP73GS5J">Amazon の本のページ</a></p>
+
+<p><a class="btn" href="qca-samples.zip">すべてまとめてダウンロード（ZIP）</a></p>
+
+<div class="note">
+ここにある数値は、手法の説明のために作った架空のデータです。実在の学校・生徒・教員のものではありません。
+</div>
+
+<h2>サンプルデータ（CSV）</h2>
+<p>1行目が列の名前です。条件と結果は 1（あてはまる）か 0（あてはまらない）の二値で入れてあります。文字コードは UTF-8（BOM つき）なので、Excel でそのまま開けます。</p>
+<table>
+<tr><th>ファイル</th><th>中身（列の名前）</th></tr>
+<tr><td><a href="files/csQCAサンプル01.csv">csQCAサンプル01.csv</a></td><td>Student、家庭の声かけ、宿題の量、授業の理解度、【結果】宿題の提出</td></tr>
+<tr><td><a href="files/csQCAサンプル02.csv">csQCAサンプル02.csv</a></td><td>Teacher、指導案（PLAN）、助言（ADVICE）、児童（STUDENT）、連携（PARENT）、【結果】学級経営の成功</td></tr>
+<tr><td><a href="files/csQCAサンプル03.csv">csQCAサンプル03.csv</a></td><td>Student、RULES、SKILL、FOLLOW、SMILE、DIAL、EMPATHY、SUCCESS</td></tr>
+</table>
+
+<h2>分析のしかた</h2>
+<p>本の付録Aで紹介している、ブラウザで動く QCA ツールで読み込めます。</p>
+<ul>
+<li><a href="https://k518-2026.github.io/AnalysisLabs/tools/qca/">QCA ツール（AnalysisLabs）</a></li>
+</ul>
+<p>R や JASP でも分析できます。その場合は、読み込む列の名前と、結果の列を指定してください。</p>
+
+<footer>MIT License　© 2026 K.Yamamoto</footer>
+</main>
+</body>
+</html>
