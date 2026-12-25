@@ -14,7 +14,7 @@ https://k518-2026.github.io/BookSamples/
 | `jasp-category` | カテゴリデータ分析 | 架空のデータ（csv）と JASP ファイル |
 | `jasp` | JASP の本6冊 | 使う例題の一覧と配布元のリンク（データは置かない） |
 | `meta-analysis` | メタ分析の教科書 | 付録Bのデータ（csv） |
-| `web-survey` | Webアンケートと統計分析の架け橋 | 各章のデータの形の例（csv） |
+| `web-survey` | Webアンケートと統計分析の架け橋 | 各章のデータの形の例と、架空の練習データ（csv） |
 | `lean-intro` | Lean で学ぶ数学の証明 | 本のコードを部ごとにまとめた Lean ファイル（第1〜4部・付録A） |
 | `lean-ai` | AI に証明を書かせて、Lean で確かめる | 章ごとの Lean ファイル、練習問題、付録Eの解答 |
 | `lean-why` | Lean はなぜ証明できるのか | 章ごとの Lean ファイル |
