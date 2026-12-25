@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>メタ分析の教科書　サンプルデータ</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="crumb"><a href="../">書籍のサンプルファイル</a> ＞ メタ分析の教科書</p>
+<h1>メタ分析の教科書　サンプルデータ</h1>
+<p class="sub">研究を統合し、確かなエビデンスをつくる（教育情報分析研究会）　<a href="https://www.amazon.co.jp/dp/B0HLH87NMJ">Amazon の本のページ</a></p>
+<p><a class="btn" href="meta-analysis-samples.zip">すべてまとめてダウンロード（ZIP）</a></p>
+<div class="note">付録Bの通し例題のデータです。説明のために作った架空のデータで、実在の研究・学校・生徒とは関係がありません。</div>
+<h2><a href="files/meta_data.csv">meta_data.csv</a>（表B.1・表B.2・研究の属性）</h2>
+<table>
+<tr><th>列</th><th>中身</th></tr>
+<tr><td>study / year / weeks / grade / band</td><td>研究の記号 / 出版年 / 介入期間（週） / 平均学年 / 学年区分（1-2、3）</td></tr>
+<tr><td>n1 / m1 / sd1</td><td>振り返りシートあり：人数 / 平均 / 標準偏差</td></tr>
+<tr><td>n2 / m2 / sd2</td><td>なし（通常授業）：人数 / 平均 / 標準偏差</td></tr>
+<tr><td>event1 / event2</td><td>到達基準に達した人数（あり / なし）</td></tr>
+</table>
+<p>列の名前は、第24章の R コードに合わせています。次のように読み込めば、データを打ち込まずに続きを実行できます。</p>
+<p><code>dat &lt;- read.csv("meta_data.csv", fileEncoding = "UTF-8-BOM")</code></p>
+<h2><a href="files/meta_effect.csv">meta_effect.csv</a>（表B.3）</h2>
+<p>Hedges の g、標準誤差、分散、逆分散の重みと、固定効果・変量効果モデルの重み（％）です。本の表と同じ桁に丸めた値なので、自分の計算の答え合わせに使ってください。</p>
+<footer>MIT License　© 2026 K.Yamamoto</footer>
+</main>
+</body>
+</html>
