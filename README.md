@@ -13,8 +13,9 @@ https://k518-2026.github.io/BookSamples/
 | `lean-intro` | Lean で学ぶ数学の証明 | 本のコードを部ごとにまとめた Lean ファイル（第1〜4部・付録A） |
 | `lean-ai` | AI に証明を書かせて、Lean で確かめる | 章ごとの Lean ファイル、練習問題、付録Eの解答 |
 | `lean-why` | Lean はなぜ証明できるのか | 章ごとの Lean ファイル |
+| `copyright-lean` | 著作権法を Lean で確かめる | Lean のプロジェクト（ZIP） |
 
-Lean のファイルは、Lean 4.35.0・Mathlib（v4.35.0）で、すべてエラーなく通ることを確認しています。
+`lean-intro`・`lean-ai`・`lean-why` の Lean のファイルは、Lean 4.35.0・Mathlib（v4.35.0）で、すべてエラーなく通ることを確認しています。`copyright-lean` は、Lean 4.37.1（Mathlib なし）で確認しています。
 
 『生成AIと作る、学校の校務自動化 GAS入門』（第1巻〜第3巻）のサンプルは、別のリポジトリ（GasKoumuSamples）にあります。
 
